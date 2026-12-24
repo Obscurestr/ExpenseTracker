@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="../sql/ExpenseTrackerDB.sql" />
+  </Folder>
+  <Project Path="ExpenseTracker.Data/ExpenseTracker.Data.csproj" Id="d2e826dd-88db-4dd2-a456-15f0bb7d9072" />
+  <Project Path="ExpenseTracker.Database/ExpenseTracker.Database.csproj" Id="556bdc9f-9953-4722-9431-ab08707f783d" />
+  <Project Path="ExpenseTracker.ExchangeRates/ExpenseTracker.ExchangeRates.csproj" Id="20f3462b-d415-4e2e-8b2a-17622b2ab49c" />
+  <Project Path="ExpenseTracker.Views/ExpenseTracker.Views.csproj" Id="4732afc4-ae3c-4ae1-a644-6ce580e8aadf" />
+  <Project Path="ExpenseTracker.Web/ExpenseTracker.Web.csproj" Id="e09b01b6-7ac2-449e-9f9c-b65446eced8c" />
+</Solution>

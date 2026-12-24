@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ExchangeRates baseCurrency="RSD" source="Simulated data">
+	<Day date="2026-12-01">
+		<Rate code="EUR" name="Euro" unit="1">117.1500</Rate>
+		<Rate code="USD" name="US Dollar" unit="1">110.6100</Rate>
+		<Rate code="CHF" name="Swiss Franc" unit="1">125.3400</Rate>
+		<Rate code="GBP" name="Pound Sterling" unit="1">136.8800</Rate>
+		<Rate code="BAM" name="Convertible Mark" unit="1">59.8978</Rate>
+		<Rate code="HUF" name="Hungarian Forint" unit="100">30.0500</Rate>
+	</Day>
+	<Day date="2026-12-02">
+		<Rate code="EUR" name="Euro" unit="1">117.1450</Rate>
+		<Rate code="USD" name="US Dollar" unit="1">110.4200</Rate>
+		<Rate code="CHF" name="Swiss Franc" unit="1">125.4100</Rate>
+		<Rate code="GBP" name="Pound Sterling" unit="1">136.9500</Rate>
+		<Rate code="BAM" name="Convertible Mark" unit="1">59.8953</Rate>
+		<Rate code="HUF" name="Hungarian Forint" unit="100">30.0800</Rate>
+	</Day>
+	<Day date="2026-12-03">
+		<Rate code="EUR" name="Euro" unit="1">117.1480</Rate>
+		<Rate code="USD" name="US Dollar" unit="1">110.2900</Rate>
+		<Rate code="CHF" name="Swiss Franc" unit="1">125.3800</Rate>
+		<Rate code="GBP" name="Pound Sterling" unit="1">136.7200</Rate>
+		<Rate code="BAM" name="Convertible Mark" unit="1">59.8968</Rate>
+		<Rate code="HUF" name="Hungarian Forint" unit="100">30.1000</Rate>
+	</Day>
+	<Day date="2026-12-04">
+		<Rate code="EUR" name="Euro" unit="1">117.1520</Rate>
+		<Rate code="USD" name="US Dollar" unit="1">110.3500</Rate>
+		<Rate code="CHF" name="Swiss Franc" unit="1">125.2900</Rate>
+		<Rate code="GBP" name="Pound Sterling" unit="1">136.6100</Rate>
+		<Rate code="BAM" name="Convertible Mark" unit="1">59.9000</Rate>
+		<Rate code="HUF" name="Hungarian Forint" unit="100">30.1200</Rate>
+	</Day>
+	<Day date="2026-12-07">
+		<Rate code="EUR" name="Euro" unit="1">117.1550</Rate>
+		<Rate code="USD" name="US Dollar" unit="1">110.5100</Rate>
+		<Rate code="CHF" name="Swiss Franc" unit="1">125.3300</Rate>
+		<Rate code="GBP" name="Pound Sterling" unit="1">136.7400</Rate>
+		<Rate code="BAM" name="Convertible Mark" unit="1">59.9003</Rate>
+		<Rate code="HUF" name="Hungarian Forint" unit="100">30.0900</Rate>
+	</Day>
+	<Day date="2026-12-08">
+		<Rate code="EUR" name="Euro" unit="1">117.1600</Rate>
+		<Rate code="USD" name="US Dollar" unit="1">110.7300</Rate>
+		<Rate code="CHF" name="Swiss Franc" unit="1">125.4700</Rate>
+		<Rate code="GBP" name="Pound Sterling" unit="1">136.9100</Rate>
+		<Rate code="BAM" name="Convertible Mark" unit="1">59.9031</Rate>
+		<Rate code="HUF" name="Hungarian Forint" unit="100">30.0700</Rate>
+	</Day>
+</ExchangeRates>
+
+

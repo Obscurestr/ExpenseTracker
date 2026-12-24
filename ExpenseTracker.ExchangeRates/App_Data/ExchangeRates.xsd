@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+	<xs:simpleType name="CurrencyCodeType">
+		<xs:restriction base="xs:string">
+			<xs:pattern value="[A-Z]{3}"/>
+		</xs:restriction>
+	</xs:simpleType>
+
+	<xs:simpleType name="RateType">
+		<xs:restriction base="xs:decimal">
+			<xs:minExclusive value="0"/>
+			<xs:fractionDigits value="6"/>
+		</xs:restriction>
+	</xs:simpleType>
+
+	<xs:element name="ExchangeRates">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="Day" maxOccurs="unbounded">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="Rate" maxOccurs="unbounded">
+								<xs:complexType>
+									<xs:simpleContent>
+										<xs:extension base="RateType">
+											<xs:attribute name="code" type="CurrencyCodeType"   use="required"/>
+											<xs:attribute name="name" type="xs:string"          use="required"/>
+											<xs:attribute name="unit" type="xs:positiveInteger" use="required"/>
+										</xs:extension>
+									</xs:simpleContent>
+								</xs:complexType>
+							</xs:element>
+						</xs:sequence>
+						<xs:attribute name="date" type="xs:date" use="required"/>
+					</xs:complexType>
+				</xs:element>
+			</xs:sequence>
+			<xs:attribute name="baseCurrency" type="CurrencyCodeType" use="required"/>
+			<xs:attribute name="source"       type="xs:string"        use="optional"/>
+		</xs:complexType>
+	</xs:element>
+
+</xs:schema>
